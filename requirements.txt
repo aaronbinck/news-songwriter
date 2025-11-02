@@ -1,0 +1,12 @@
+feedparser
+python-dotenv
+pydantic
+pyyaml
+requests
+tenacity
+tiktoken
+openai>=1.44.0
+playwright
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib

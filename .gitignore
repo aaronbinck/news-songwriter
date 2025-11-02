@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+out/*.log
+out/*.md
+out/*.txt
+playwright/storage.json
+.env
+gmail_token.json

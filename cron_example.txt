@@ -1,0 +1,2 @@
+# Run daily at 5:00 AM Eastern
+0 5 * * * TZ=America/New_York /bin/bash -lc 'cd ~/GitProjects/daily-news-song && source venv/bin/activate && python gen_song.py >> out/cron.log 2>&1'
